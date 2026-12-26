@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_polaris_configurable_menu_item">
+    <sys_polaris_configurable_menu_item action="INSERT_OR_UPDATE">
+        <application_id/>
+        <menu_id display_value="Loaner Request">31dbd7cfed9913107f443f1dfe136911</menu_id>
+        <module_id display_value="All">960db2cbedd513107f443f1dfe1369a0</module_id>
+        <order>200000</order>
+        <sys_class_name>sys_polaris_configurable_menu_item</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 12:25:26</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>511c5fcfed9913107f443f1dfe1369e9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>31dbd7cfed9913107f443f1dfe136911</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">481b6e8fed5513107f443f1dfe136920</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name>sys_polaris_configurable_menu_item_511c5fcfed9913107f443f1dfe1369e9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 12:26:15</sys_updated_on>
+        <type>module</type>
+    </sys_polaris_configurable_menu_item>
+</record_update>
