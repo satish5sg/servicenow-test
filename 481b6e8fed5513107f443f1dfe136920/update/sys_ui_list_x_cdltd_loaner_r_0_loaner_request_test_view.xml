@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_cdltd_loaner_r_0_loaner_request" version="2" view="Test_View">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>number</element>
+            <list_id display_value="x_cdltd_loaner_r_0_loaner_request" element="NULL" name="x_cdltd_loaner_r_0_loaner_request" parent="NULL" relationship="NULL" sys_domain="global" view="4b3a5e5b591113107f44d79b6f79e24f">f12d7397599913107f44d79b6f79e2b6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-27 09:28:13</sys_created_on>
+            <sys_id>b12d7397599913107f44d79b6f79e2b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-27 09:28:13</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>priority</element>
+            <list_id display_value="x_cdltd_loaner_r_0_loaner_request" element="NULL" name="x_cdltd_loaner_r_0_loaner_request" parent="NULL" relationship="NULL" sys_domain="global" view="4b3a5e5b591113107f44d79b6f79e24f">f12d7397599913107f44d79b6f79e2b6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-27 09:28:13</sys_created_on>
+            <sys_id>392d7397599913107f44d79b6f79e2b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-27 09:28:13</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>state</element>
+            <list_id display_value="x_cdltd_loaner_r_0_loaner_request" element="NULL" name="x_cdltd_loaner_r_0_loaner_request" parent="NULL" relationship="NULL" sys_domain="global" view="4b3a5e5b591113107f44d79b6f79e24f">f12d7397599913107f44d79b6f79e2b6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-27 09:28:13</sys_created_on>
+            <sys_id>bd2d7397599913107f44d79b6f79e2b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-27 09:28:13</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>assigned_to</element>
+            <list_id display_value="x_cdltd_loaner_r_0_loaner_request" element="NULL" name="x_cdltd_loaner_r_0_loaner_request" parent="NULL" relationship="NULL" sys_domain="global" view="4b3a5e5b591113107f44d79b6f79e24f">f12d7397599913107f44d79b6f79e2b6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-27 09:28:13</sys_created_on>
+            <sys_id>352d7397599913107f44d79b6f79e2b8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-27 09:28:13</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>short_description</element>
+            <list_id display_value="x_cdltd_loaner_r_0_loaner_request" element="NULL" name="x_cdltd_loaner_r_0_loaner_request" parent="NULL" relationship="NULL" sys_domain="global" view="4b3a5e5b591113107f44d79b6f79e24f">f12d7397599913107f44d79b6f79e2b6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-27 09:28:13</sys_created_on>
+            <sys_id>b92d7397599913107f44d79b6f79e2b8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-27 09:28:13</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_class_name</element>
+            <list_id display_value="x_cdltd_loaner_r_0_loaner_request" element="NULL" name="x_cdltd_loaner_r_0_loaner_request" parent="NULL" relationship="NULL" sys_domain="global" view="4b3a5e5b591113107f44d79b6f79e24f">f12d7397599913107f44d79b6f79e2b6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-27 09:28:13</sys_created_on>
+            <sys_id>312d7397599913107f44d79b6f79e2b9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-27 09:28:13</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>requested_for</element>
+            <list_id display_value="x_cdltd_loaner_r_0_loaner_request" element="NULL" name="x_cdltd_loaner_r_0_loaner_request" parent="NULL" relationship="NULL" sys_domain="global" view="4b3a5e5b591113107f44d79b6f79e24f">f12d7397599913107f44d79b6f79e2b6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>6</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-27 09:28:13</sys_created_on>
+            <sys_id>b52d7397599913107f44d79b6f79e2b9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-27 09:28:13</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>location_to_be_used</element>
+            <list_id display_value="x_cdltd_loaner_r_0_loaner_request" element="NULL" name="x_cdltd_loaner_r_0_loaner_request" parent="NULL" relationship="NULL" sys_domain="global" view="4b3a5e5b591113107f44d79b6f79e24f">f12d7397599913107f44d79b6f79e2b6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>7</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-27 09:28:13</sys_created_on>
+            <sys_id>3d2d7397599913107f44d79b6f79e2b9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-27 09:28:13</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_cdltd_loaner_r_0_loaner_request</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-27 09:28:13</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f12d7397599913107f44d79b6f79e2b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_cdltd_loaner_r_0_loaner_request</sys_name>
+            <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">481b6e8fed5513107f443f1dfe136920</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+            <sys_update_name>sys_ui_list_x_cdltd_loaner_r_0_loaner_request_Test_View</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-27 09:28:13</sys_updated_on>
+            <sys_user/>
+            <view display_value="Test View" name="Test_View">4b3a5e5b591113107f44d79b6f79e24f</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>
