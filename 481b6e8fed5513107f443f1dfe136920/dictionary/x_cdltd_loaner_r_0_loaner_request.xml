@@ -24,5 +24,6 @@
         </element>
         <element label="End Date" mandatory="true" max_length="255" name="end_date" type="glide_date_time"/>
         <element label="Requested for" mandatory="true" max_length="32" name="requested_for" reference="sys_user" type="reference"/>
+        <element label="Test_String" max_length="40" name="test_string" type="string"/>
     </element>
 </database>
