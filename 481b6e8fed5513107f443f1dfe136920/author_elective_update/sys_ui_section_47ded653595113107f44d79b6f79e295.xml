@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="Actvities Final" section_id="47ded653595113107f44d79b6f79e295" sys_domain="global" table="x_cdltd_loaner_r_0_loaner_request" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>activity.xml</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-27 02:37:38</sys_created_on>
+            <sys_id>df2f1293595113107f44d79b6f79e266</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter display_value="Activities (filtered)">444ea5c6bf310100e628555b3f0739d6</sys_ui_formatter>
+            <sys_ui_section caption="Actvities Final" display_value="Actvities Final" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="Default view">47ded653595113107f44d79b6f79e295</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-27 02:37:38</sys_updated_on>
+            <sys_user/>
+            <type>formatter</type>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>Actvities Final</caption>
+            <header>false</header>
+            <name>x_cdltd_loaner_r_0_loaner_request</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-27 02:36:15</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>47ded653595113107f44d79b6f79e295</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_name>x_cdltd_loaner_r_0_loaner_request</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">481b6e8fed5513107f443f1dfe136920</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+            <sys_update_name>sys_ui_section_47ded653595113107f44d79b6f79e295</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-27 02:38:03</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</application>
+        <file_path/>
+        <instance_id>820f34ba979517d02a3ef5e0f053afe9</instance_id>
+        <instance_name>nowlearning-nlinst04932861-5trek-0001</instance_name>
+        <name>sys_ui_section_47ded653595113107f44d79b6f79e295</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Actvities Final" section_id="47ded653595113107f44d79b6f79e295" sys_domain="global" table="x_cdltd_loaner_r_0_loaner_request" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>activity.xml</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-27 02:37:38</sys_created_on><sys_id>df2f1293595113107f44d79b6f79e266</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter display_value="Activities (filtered)">444ea5c6bf310100e628555b3f0739d6</sys_ui_formatter><sys_ui_section caption="Actvities Final" display_value="Actvities Final" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="Default view">47ded653595113107f44d79b6f79e295</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-27 02:37:38</sys_updated_on><sys_user/><type>formatter</type></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Actvities Final</caption><header>false</header><name>x_cdltd_loaner_r_0_loaner_request</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-27 02:36:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>47ded653595113107f44d79b6f79e295</sys_id><sys_mod_count>1</sys_mod_count><sys_name>x_cdltd_loaner_r_0_loaner_request</sys_name><sys_overrides/><sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">481b6e8fed5513107f443f1dfe136920</sys_package><sys_policy/><sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope><sys_update_name>sys_ui_section_47ded653595113107f44d79b6f79e295</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-27 02:38:03</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>408256570</payload_hash>
+        <record_name>Loaner Request</record_name>
+        <reverted_from/>
+        <source>f0e5d897ed1153107f443f1dfe13697a</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 02:38:03</sys_created_on>
+        <sys_id>294fd293595113107f44d79b6f79e224</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b55cbe1f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 02:38:03</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>6d4fd293e8511310cda82d1896480223</update_guid>
+        <update_guid_history>6d4fd293e8511310cda82d1896480223:408256570,df2f1293c6511310099af59a5d610668:1251528482,f71f9e534c5113106b53aea81fab0a6e:-733004987,dfde1a5310511310c193df378651c20e:1251528482</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 02:44:30</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>51b6b743fc6d43b19f9804390b9aace9</sys_id>
+        <sys_metadata>47ded653595113107f44d79b6f79e295</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Actvities Final</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">481b6e8fed5513107f443f1dfe136920</sys_package>
+        <sys_parent display_value="Loaner Request">40bc2a43ed9513107f443f1dfe136950</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_scope_delete display_value="">0117655a4dbd4691913df29986697fb9</sys_scope_delete>
+        <sys_update_name>sys_ui_section_47ded653595113107f44d79b6f79e295</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_47ded653595113107f44d79b6f79e295">294fd293595113107f44d79b6f79e224</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 02:44:30</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

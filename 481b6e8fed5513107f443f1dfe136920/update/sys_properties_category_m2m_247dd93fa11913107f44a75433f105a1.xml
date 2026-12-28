@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties_category_m2m">
+    <sys_properties_category_m2m action="INSERT_OR_UPDATE">
+        <category display_value="Loaner Request">a08bd17ba11913107f44a75433f1055b</category>
+        <order>200</order>
+        <property display_value="x_cdltd_loaner_r_0.return.remindtime" name="x_cdltd_loaner_r_0.return.remindtime">639c15fba11913107f44a75433f105d1</property>
+        <sys_class_name>sys_properties_category_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 11:07:25</sys_created_on>
+        <sys_id>247dd93fa11913107f44a75433f105a1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_cdltd_loaner_r_0.return.remindtime.Loaner Request</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">481b6e8fed5513107f443f1dfe136920</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name>sys_properties_category_m2m_247dd93fa11913107f44a75433f105a1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 11:07:25</sys_updated_on>
+    </sys_properties_category_m2m>
+</record_update>

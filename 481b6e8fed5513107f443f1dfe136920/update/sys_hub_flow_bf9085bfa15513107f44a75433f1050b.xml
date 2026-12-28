@@ -1,0 +1,1199 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=6311000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Basic flow assigned work on a Loaner Laptop</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>loaner_laptop</internal_name>
+        <label_cache>[{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Loaner Request Record","reference":"x_cdltd_loaner_r_0_loaner_request","reference_display":"Loaner Request","type":"reference","base_type":"reference","usedInstances":{"695c42ff-3c20-4f04-b67f-f8f730360e9b":["record"],"32138a7d-fbd5-45b7-be56-37d59fc0ea85":["record"],"5d49547d-733a-43ab-a075-c6295a717e53":["parent"],"dbff9405-11da-46ea-b50e-3d77f9c2083a":["parent"],"a0c31ca7-28c9-4cdd-93b3-5dcfb164bcd3":["record"],"7a1b5737-ee25-4e9d-ae6d-4286f5c0e1f0":["record"]},"attributes":{}}]</label_cache>
+        <master_snapshot>a4b85937a11913107f44a75433f105d5</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Loaner Laptop</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>8db89937a11913107f44a75433f1055c</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 09:01:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bf9085bfa15513107f44a75433f1050b</sys_id>
+        <sys_mod_count>29</sys_mod_count>
+        <sys_name>Loaner Laptop</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">481b6e8fed5513107f443f1dfe136920</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name>sys_hub_flow_bf9085bfa15513107f44a75433f1050b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:41</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>55b8d937a11913107f44a75433f1050c</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=bf9085bfa15513107f44a75433f1050b"/>
+    <sys_variable_value action="delete_multiple" query="document_key=bf9085bfa15513107f44a75433f1050b"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_cdltd_loaner_r_0_loaner_request">item_type=cmdb_ci_computer^state=14<item display_value="Laptop" endquery="false" field="item_type" goto="false" newquery="false" operator="=" or="false" value="cmdb_ci_computer"/>
+            <item display_value="Reserved" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="14"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8db89937a11913107f44a75433f1055c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:41</sys_updated_on>
+        <table>x_cdltd_loaner_r_0_loaner_request</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>bf9085bfa15513107f44a75433f1050b</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:41</sys_created_on>
+        <sys_id>85b89937a11913107f44a75433f1055e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:41</sys_updated_on>
+        <trigger display_value="">8db89937a11913107f44a75433f1055c</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=bf9085bfa15513107f44a75433f1050b^sys_idNOT IN85b89937a11913107f44a75433f1055e"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=bf9085bfa15513107f44a75433f1050b"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=bf9085bfa15513107f44a75433f1050b^sys_idNOT INfb9085bfa15513107f44a75433f1050f"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>bf9085bfa15513107f44a75433f1050b</id>
+        <name>Loaner Laptop</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 09:01:28</sys_created_on>
+        <sys_id>fb9085bfa15513107f44a75433f1050f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 09:01:28</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=fb9085bfa15513107f44a75433f1050f"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=bf9085bfa15513107f44a75433f1050b^sys_idNOT IN43168db7a19513107f44a75433f105db,5cf0cdbfa15513107f44a75433f1058d,a0f0cdbfa15513107f44a75433f105cf"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Loaner Laptop">bf9085bfa15513107f44a75433f1050b</model>
+        <model_id>bf9085bfa15513107f44a75433f1050b</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_bf9085bfa15513107f44a75433f1050b</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 09:25:27</sys_created_on>
+        <sys_id>43168db7a19513107f44a75433f105db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 09:25:27</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=43168db7a19513107f44a75433f105db"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Loaner Laptop">bf9085bfa15513107f44a75433f1050b</model>
+        <model_id>bf9085bfa15513107f44a75433f1050b</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_bf9085bfa15513107f44a75433f1050b</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 09:02:53</sys_created_on>
+        <sys_id>5cf0cdbfa15513107f44a75433f1058d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 09:25:27</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=5cf0cdbfa15513107f44a75433f1058d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Loaner Laptop">bf9085bfa15513107f44a75433f1050b</model>
+        <model_id>bf9085bfa15513107f44a75433f1050b</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_bf9085bfa15513107f44a75433f1050b</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 09:02:53</sys_created_on>
+        <sys_id>a0f0cdbfa15513107f44a75433f105cf</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 09:25:27</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a0f0cdbfa15513107f44a75433f105cf"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=bf9085bfa15513107f44a75433f1050b"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=bf9085bfa15513107f44a75433f1050b"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=bf9085bfa15513107f44a75433f1050b^sys_idNOT IN65f001ffa15513107f44a75433f1054c"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Loaner Laptop">bf9085bfa15513107f44a75433f1050b</flow>
+        <generation_source/>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 09:02:58</sys_created_on>
+        <sys_id>65f001ffa15513107f44a75433f1054c</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:09:05</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=bf9085bfa15513107f44a75433f1050b^sys_idNOT INd86101ffa15513107f44a75433f1056e,5102c933a19513107f44a75433f10542,9bf281b3a19513107f44a75433f105d2,7e150577a19513107f44a75433f105fe,7a2fc533a1d513107f44a75433f10548,fcaf4d77a1d513107f44a75433f10580"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Loaner Laptop">bf9085bfa15513107f44a75433f1050b</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 09:04:48</sys_created_on>
+        <sys_id>d86101ffa15513107f44a75433f1056e</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:09:05</sys_updated_on>
+        <ui_id>695c42ff-3c20-4f04-b67f-f8f730360e9b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XW2+bSBTHv4rFs8c7AwMe8lbZjjZSt5GctPvQrdAwl3ikMVAuabxRvvsOeLDBdlwrcdOt1Dc4w5z5n8uPA58fHcWdCweHTBCKERkjF0IEg8BjFMWxF7AYxgI7QyehS2GezAVLc27u76muasPj4yQXtBR8kOaDjxmvLyM0YlWei6R8ejKPclVkmq4+2R3GwhZKc7PuXHz+MnQymhvnpcidi8edpXKViUjTWGizcZqyammcDq6mxsepwtvd81b5biT1GeaeW++Rqo1mqdaDho54KEXChTlNUl2IobOkiYkyzVfORZlXxmDi59eJXm2eWKikXAe6pA+F+te499z6OSlMZMwmYXMb2QS1uUkVE9dZqdJkbSlprNvEpbpaJh/WEdSpFZJWuuyktiqMP5HVkmsRa4XyZpF+m7fnXaqkCc6q1SmjenNHyzJXcVWKoq5GpW4PZWdtfn+wLlJpU8qoER0VaZU38c5nk+v5NPr73e3kz9k8ms9ubudXk9tZvUNo0bhe0ixTyV2U5em9ahSaeJejO21uRlKn30xghbpLRpTVyRmZKtDRpbFPG/Mnmqv60L+MG7O5VvkxUV8rcdV0ipTIQ0EAEIIewCgOQEiED6DwKfZdHPiB6zw1VYm+VnVC1vm1mYyaYqyDahrIPFqwXGXlOyPmXtj8PQ1bovyjjUm3fdjxuaXqIWJclzzSKU1MMvMIbi6Fiago97F636wP5pv1l0F2W8sZfFjLOTWU3uZnQrOY9WyWMvc4ZdZyCmYE/hzMrKLXc9ZLTx+zfmWKaN1+VnTj9a1YchEJCY494MXYBziUEhBIMMCCQua7fIwR+y5L3yXo+KtdbtuMpQlXdRRFh6CiNJPonwpCjyN/n5bd5ZfBMumefKrqg5sPhWKJ6dksMd655hKG8Cchc67J1EtPn5heht+EDMFJEPuQACEJAdgbExAi1wVBQDlCmHEJzzllID/WbbLz3VaqpUirMpKa3nUogftktG+SF44PU9U/Lq2LUzW2m2dJ84qzWp8Vb7mI01QLmmyhwGcbI/hXHyPb3OzMkG553oQIxigxQ4GC0GMC4CBmgEgmgSdiX3p+TOIxfPWsYMd7LNxvJV7ltKnZloVz/qlsvZ+q78DW5yVbApoKde0WBP83CC0Ieyna+XXZLvwoGhZm35SuirqShr59PgSiYz+u/0YowG6IAA2xC8JAjAWWJPBo+Go+CDraf3K/2Qq2ELzS4sfwsSlpC8gJAtu9N1tlz2u2gOSdcywbwRn/NXY/ndgy6Yo4REpH/f+UmG7O+rB0q/Y2s8N1kccFA4ibTyrsBi4gHh6DcUhiiE1fxJ54MRtf/gOaNtLw/RIAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d86101ffa15513107f44a75433f1056e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Loaner Laptop">bf9085bfa15513107f44a75433f1050b</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 09:07:36</sys_created_on>
+        <sys_id>5102c933a19513107f44a75433f10542</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:09:05</sys_updated_on>
+        <ui_id>32138a7d-fbd5-45b7-be56-37d59fc0ea85</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XW2+bSBTHv4rFs8c7AwMe8lbZjjZSt5GctPvQrdAwl3ikMVAuabxRvvsOeLDBdlwrcdOt1Dc4w5z5n8uPA58fHcWdCweHTBCKERkjF0IEg8BjFMWxF7AYxgI7QyehS2GezAVLc27u76muasPj4yQXtBR8kOaDjxmvLyM0YlWei6R8ejKPclVkmq4+2R3GwhZKc7PuXHz+MnQymhvnpcidi8edpXKViUjTWGizcZqyammcDq6mxsepwtvd81b5biT1GeaeW++Rqo1mqdaDho54KEXChTlNUl2IobOkiYkyzVfORZlXxmDi59eJXm2eWKikXAe6pA+F+te499z6OSlMZMwmYXMb2QS1uUkVE9dZqdJkbSlprNvEpbpaJh/WEdSpFZJWuuyktiqMP5HVkmsRa4XyZpF+m7fnXaqkCc6q1SmjenNHyzJXcVWKoq5GpW4PZWdtfn+wLlJpU8qoER0VaZU38c5nk+v5NPr73e3kz9k8ms9ubudXk9tZvUNo0bhe0ixTyV2U5em9ahSaeJejO21uRlKn30xghbpLRpTVyRmZKtDRpbFPG/Mnmqv60L+MG7O5VvkxUV8rcdV0ipTIQ0EAEIIewCgOQEiED6DwKfZdHPiB6zw1VYm+VnVC1vm1mYyaYqyDahrIPFqwXGXlOyPmXtj8PQ1bovyjjUm3fdjxuaXqIWJclzzSKU1MMvMIbi6Fiago97F636wP5pv1l0F2W8sZfFjLOTWU3uZnQrOY9WyWMvc4ZdZyCmYE/hzMrKLXc9ZLTx+zfmWKaN1+VnTj9a1YchEJCY494MXYBziUEhBIMMCCQua7fIwR+y5L3yXo+KtdbtuMpQlXdRRFh6CiNJPonwpCjyOyT8vu8stgmXRPPlX1wc2HQrHE9GyWGO9ccwlD+JOQOddk6qWnT0wvw29ChuAkiH1IgJCEAOyNCQiR64IgoBwhzLiE55wykB/rNtn5bivVUqRVGUlN7zqUwH0y2jfJC8eHqeofl9bFqRrbzbOkecVZrc+Kt1zEaaoFTbZQ4LONEfyrj5FtbnZmSLc8b0IEY5SYoUBB6DEBcBAzQCSTwBOxLz0/JvEYvnpWsOM9Fu63Eq9y2tRsy8I5/1S23k/Vd2Dr85ItAU2FunYLgv8bhBaEvRTt/LpsF34UDQuzb0pXRV1JQ98+HwLRsR/XfyMUYDdEgIbYBWEgxgJLEng0fDUfBB3tP7nfbAVbCF5p8WP42JS0BeQEge3em62y5zVbQPLOOZaN4Iz/GrufTmyZdEUcIqWj/n9KTDdnfVi6VXub2eG6yOOCAcTNJxV2AxcQD4/BOCQxxKYvYk+8mI0v/wFK4HKE/RIAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=5102c933a19513107f44a75433f10542"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Task">2b3a6335531003003bf1d9109ec58759</action_type>
+        <action_type_parent display_value="Create Task">3f9b1ff1531003003bf1d9109ec58775</action_type_parent>
+        <attributes/>
+        <comment>Deployment Prep</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Loaner Laptop">bf9085bfa15513107f44a75433f1050b</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 09:11:49</sys_created_on>
+        <sys_id>9bf281b3a19513107f44a75433f105d2</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:08:07</sys_updated_on>
+        <ui_id>5d49547d-733a-43ab-a075-c6295a717e53</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VVXW/TMBT9K1Geo5AutN36hkB9gg3BGA9js5z4prFwbOM4/aDqf+c6TtqOaaWqkApSHuJ7r8899+Mk9+uQs3ASwjilozQdDtNBkqT4ZMWAXQ2SK8iHl+NhHkahpBVgpKX1d2JpJgBtcyoaZ1ySnAnLiFBUgiGGJP2rC8dAxmst6Oqui3/fOoNb78xLLpgBGU7uH6JQU4OZLJhwsv7NZVcaiKAZCMS4dRyCa8cqOrqIJ5dfKMplaW14JNLjK8McoSQKYWlBMsB8BRU1RGFFJaNWmVU4saZBgwHKbqRYbSNKLi0Chi52WfOfiH6ZuLgCsLQcvG97JF2zvDkvFc/hRluupLd4nt6pRFPJa1+EazMUtBG2bzNamhrxQDvKjkTHqPhcqsWnPuGUy7a6zilUTsX2RK01PGss1G4eGUW8nkA3WxBQITipqNZczog2as5bQORXxTOBh7gQaoFEaj6TMc1dMTF2jcZTtL9rzXfUcAf8AWHw8qbtCPnROC6+tq4K4huBAXVuuLZvEG4OHeFN1G30xcFlGGW74RccBCPtKtd7O417iMm+NXiVrddvcaoWWKBM8EUz90oGcd4YF7PZPGrDleF25cPTx7pUxrp6W4ZYrXd8NICwNrAlBIJqq3RQICKWJtTKNTF+rpWz8ThRllAhewuB5x8dPY0eYOrG4W/XLw6p12iXzDt2Oh0c1mlnOUaoo2GSnEmr/mtyslTPI8u9L+kfBFoUh1ZiPN7NfkG53RPm4LlGXKtO31i8/GrquPXbegS1/vJXz+0p0247M6UEULlby4u/tpav/9P/x7/1r3j4Bc5PQGL/CAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9bf281b3a19513107f44a75433f105d2"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Task">2b3a6335531003003bf1d9109ec58759</action_type>
+        <action_type_parent display_value="Create Task">3f9b1ff1531003003bf1d9109ec58775</action_type_parent>
+        <attributes/>
+        <comment>Post Deployment</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Loaner Laptop">bf9085bfa15513107f44a75433f1050b</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 09:21:05</sys_created_on>
+        <sys_id>7e150577a19513107f44a75433f105fe</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:08:27</sys_updated_on>
+        <ui_id>dbff9405-11da-46ea-b50e-3d77f9c2083a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VVXW/TMBT9K1Geo5AutN36hkB9gg3BGA9js5z4prFw7GA7/aDqf+c6TtqOaaWqkApSHuJ7r8899+Mk9+uQs3ASwjilozQdDtNBkqT4ZMWAXQ2SK8iHl+NhHkahpBVgpKXmO7E0E4C2ORWNMy5JzoRlRCgqQRNNkv7VhWMg46YWdHXXxb9vncGtd+YlF0yDDCf3D1FYU42ZLOhwsv7NZVc1EEEzEIhx6zgE145VdHQRTy6/UJTL0trwSKTHV5o5QkkUwtKCZID5CioMRGFFJaNW6VU4sbpBgwbKbqRYbSNKLi0Chi52afhPRL9MXFwBWFoO3rc9kq5Z3pyXiudwU1uupLd4nt6pRFPJa1+EazMUtBG2bzNaGoN4UDvKjkTHqPhcqsWnPuGUy7a6zilUTsX2RK3VPGssGDePjCJeT6CbLQioEJxUtK65nJFaqzlvAZFfFc8EHuJCqAUSMXwmY5q7YmLsGo2naH/Xmu+o5g74A8Lg5U3bEfKjcVx8bV0VxDcCA0yueW3fINwcOsKbqNvoi4PLMMp2wy84CEbaVTZ7O417iMm+NXiVrddvcaoWWKB08KVm7pUM4rzRLmazeaw1V5rblQ9PH02ptHX1tgyxWu/4CLpQugpsCUGtjA2wKKFWrn2B66aJn2vlbDxOlCVUyN5C4PlHR0+jB5i6cfjb5sUh9RrtknnHTqeDwzrtLMcIdTRMkjNp1X9NTpbqeWS59yX9g0CL4tBKjMe72S8ot3vCHDzXiGvV6RuLl19NHbd+W4+g1l/+6rk9ZdptZ6aUACp3a3nx19by9X/6//i3/hUPvwBdCruh/wgAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7e150577a19513107f44a75433f105fe"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Ready for Pickup</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Loaner Laptop">bf9085bfa15513107f44a75433f1050b</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:05:02</sys_created_on>
+        <sys_id>7a2fc533a1d513107f44a75433f10548</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:09:05</sys_updated_on>
+        <ui_id>a0c31ca7-28c9-4cdd-93b3-5dcfb164bcd3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K8bPxthxGtq8jYbAYGsh2/rSFSFL14lAllxZTpOF/Pdd2bKbplsXSmAM5ifrfpx7ztVB97tQ8HAajoEn6VU6YVmaZaMkGV2O03yS5emIZxQgDaNQ0RKw0gDThuN5TWXjArvdtQFqgQfaBN8q7n5JGrPGGFB2v8dSLupK0u2d78AIWwnJMR9O7x+isKIGwS2YcLo7StltBUTSHCQ2zjRrSgQNPs4Q41TiffeiZ36sxM3AM/foRLggphyfNIlC2FhQHHBcQWUNUVhShTK12YZTaxoM4AL4rZLboWIllO2UlnRTix+IP05cXQEojfktDEfiN9QvRwsGt5UVWnURS3PZb07LplQ3nQS3WyhoI+3Bbpsa8aBylB2JjmHxZaWfFv28uVCtOs9WakblcKLWGpE3Fmp3HSChXUpJq0qoJamMXou2GamU8VLiIS6kfsKZtViqmDLHO8YF0XiO8VkbvqNGOBGfEQab96148ti4uZ0MT5i0mlvBpL0oLK2ZEZX9gMBr8DT3kXdufvGWAdjV830fYD67d0MYl5YTqakCQwxJhl94bKC2r+37qc0HiyH/PjN/dXSCm47OqVJeNP9Gmrfzi5h388XZ3Hz5l9zsGf1jdv6TiZPRm6/YwU23vq0PDFxbfHC/N0mS8XTy2qzH6Xd6FUoEtRB0sNHJrHuAuQDJ61/I6M3qB5C1HzA8v2dzbDpJ2u//K3zGV/jhJwpQsZhBCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7a2fc533a1d513107f44a75433f10548"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Closed Complete</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Loaner Laptop">bf9085bfa15513107f44a75433f1050b</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:07:05</sys_created_on>
+        <sys_id>fcaf4d77a1d513107f44a75433f10580</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:09:05</sys_updated_on>
+        <ui_id>7a1b5737-ee25-4e9d-ae6d-4286f5c0e1f0</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K8bPxthxGtq8jYbAYGsh2/rSFSFL14lAllxZTpOF/Pdd2bKbplsXSmAM5ifrfpx7ztVB97tQ8HAajoEn6VU6YVmaZaMkGV2O03yS5emIZxQgDaNQ0RKw0gDThuN5TWXjArvdtQFqgQfaBN8q7n5JGrPGGFB2v8dSLupK0u2d78AIWwnJMR9O7x+isKIGwS2YcLo7StltBUTSHCQ2zjRrSgQNPs4Q41TiffeiZ36sxM3AM/foRLggphyfNIlC2FhQHHBcQWUNUVhShTK12YZTaxoM4AL4rZLboWIllO2UlnRTix+IP05cXQEojfktDEfiN9QvRwsGt5UVWnURS3PZb07LplQ3nQS3WyhoI+3Bbpsa8aBylB2JjmHxZaWfFv28uVCtOs9WakblcKLWGpE3Fmp3HSChXUpJq0qoJamMXou2GamU8VLiIS6kfsKZtViqmDLHO8YF0XiO8VkbvqNGOBGfEQab96148ti4uZ0MT5i0mlvBpL0oLK2ZEZX9gMBr8DT3kXdufvGWAdjV830fYD67d0MYl5YTqakCQwxJhl94bKC2r+37qc0HiyH/PjN/dXSCm47OqVJeNP9Gmrfzi5h388XZ3Hz5l9zsGf1jdv6TiZPRm6/YwU23vq0PDFxbfHC/N0mS8ey1V4+y73QqlIhpIehQo5M59wBzAZLXvxDRW9UPIGs/YHh8z+bXdJK03/83+Ixv8MNPt1pE2D8IAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=fcaf4d77a1d513107f44a75433f10580"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=bf9085bfa15513107f44a75433f1050b"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=bf9085bfa15513107f44a75433f1050b"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=bf9085bfa15513107f44a75433f1050b"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=bf9085bfa15513107f44a75433f1050b"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_bf9085bfa15513107f44a75433f1050b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 09:02:53</sys_created_on>
+        <sys_id>a4f0cdbfa15513107f44a75433f105d5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">481b6e8fed5513107f443f1dfe136920</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 09:02:53</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_bf9085bfa15513107f44a75433f1050b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 09:25:27</sys_created_on>
+        <sys_id>cf168db7a19513107f44a75433f105de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">481b6e8fed5513107f443f1dfe136920</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 09:25:27</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_bf9085bfa15513107f44a75433f1050b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 09:02:53</sys_created_on>
+        <sys_id>e4f0cdbfa15513107f44a75433f105ca</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">481b6e8fed5513107f443f1dfe136920</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 09:02:53</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_bf9085bfa15513107f44a75433f1050b"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_bf9085bfa15513107f44a75433f1050b"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Basic flow assigned work on a Loaner Laptop</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>loaner_laptop</internal_name>
+        <label_cache>[{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Loaner Request Record","reference":"x_cdltd_loaner_r_0_loaner_request","reference_display":"Loaner Request","type":"reference","base_type":"reference","usedInstances":{"695c42ff-3c20-4f04-b67f-f8f730360e9b":["record"],"32138a7d-fbd5-45b7-be56-37d59fc0ea85":["record"],"5d49547d-733a-43ab-a075-c6295a717e53":["parent"],"dbff9405-11da-46ea-b50e-3d77f9c2083a":["parent"],"a0c31ca7-28c9-4cdd-93b3-5dcfb164bcd3":["record"],"7a1b5737-ee25-4e9d-ae6d-4286f5c0e1f0":["record"]},"attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>Loaner Laptop</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Loaner Laptop">bf9085bfa15513107f44a75433f1050b</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a4b85937a11913107f44a75433f105d5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:40</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=a4b85937a11913107f44a75433f105d5"/>
+    <sys_variable_value action="delete_multiple" query="document_key=a4b85937a11913107f44a75433f105d5"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=a4b85937a11913107f44a75433f105d5"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=a4b85937a11913107f44a75433f105d5^sys_idNOT INe4b85937a11913107f44a75433f105d6"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>a4b85937a11913107f44a75433f105d5</id>
+        <name>Loaner Laptop</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:40</sys_created_on>
+        <sys_id>e4b85937a11913107f44a75433f105d6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:40</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=e4b85937a11913107f44a75433f105d6"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=a4b85937a11913107f44a75433f105d5^sys_idNOT IN24b85937a11913107f44a75433f105d8,f0b89937a11913107f44a75433f1051d,f0b89937a11913107f44a75433f10528"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Loaner Laptop">a4b85937a11913107f44a75433f105d5</model>
+        <model_id>a4b85937a11913107f44a75433f105d5</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_a4b85937a11913107f44a75433f105d5</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:40</sys_created_on>
+        <sys_id>24b85937a11913107f44a75433f105d8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:40</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=24b85937a11913107f44a75433f105d8"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Loaner Laptop">a4b85937a11913107f44a75433f105d5</model>
+        <model_id>a4b85937a11913107f44a75433f105d5</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_a4b85937a11913107f44a75433f105d5</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:40</sys_created_on>
+        <sys_id>f0b89937a11913107f44a75433f1051d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:40</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f0b89937a11913107f44a75433f1051d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Loaner Laptop">a4b85937a11913107f44a75433f105d5</model>
+        <model_id>a4b85937a11913107f44a75433f105d5</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_a4b85937a11913107f44a75433f105d5</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:41</sys_created_on>
+        <sys_id>f0b89937a11913107f44a75433f10528</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:41</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f0b89937a11913107f44a75433f10528"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=a4b85937a11913107f44a75433f105d5"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a4b85937a11913107f44a75433f105d5"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=a4b85937a11913107f44a75433f105d5^sys_idNOT IN74b89937a11913107f44a75433f1053d"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Loaner Laptop">a4b85937a11913107f44a75433f105d5</flow>
+        <generation_source/>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:41</sys_created_on>
+        <sys_id>74b89937a11913107f44a75433f1053d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:41</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=a4b85937a11913107f44a75433f105d5^sys_idNOT INfcb89937a11913107f44a75433f10538,7cb89937a11913107f44a75433f10539,f8b89937a11913107f44a75433f1053a,b0b89937a11913107f44a75433f1053b,78b89937a11913107f44a75433f1053b,30b89937a11913107f44a75433f1053c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Loaner Laptop">a4b85937a11913107f44a75433f105d5</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:41</sys_created_on>
+        <sys_id>fcb89937a11913107f44a75433f10538</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:41</sys_updated_on>
+        <ui_id>695c42ff-3c20-4f04-b67f-f8f730360e9b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XXW+jOBSG/0rFdZzFYIjp3ShptZW6UynNzF7MjpDxR2PJgQyYTrNR//sYcAIJaaadSStVmrv4+IP3vD5PDnxZO5I55w6KKMcEQTyCnutCNwx9SmCS+CFN3IQjZ+CkZMHNypzTLGdmfE9UWQXW63HOiebsLMvPPi1Z9TOGQ1rmOU/146NZymSxVGT12e4wETqXipl55/zL14GzJLk5XPPcOV/vTT1XnSIJV2bpdCNvX65eLasxy2i5MLpiuQle250TO3N2NTEzZlMlBw4c/qB5yrjRIYgq+MBZkNQkmeUr51znpQmY9NlNqlbbFXOZ6ibPBXko5P/mwb5XrRPcJEatB9thbP1pwmJCNLk1J1Nd5lu7Mkl50VjCuCCl0uNurFlws9QyS5stmiRqsztT5SL92BjibA/oXEdZGBF8WeVZKW/SErfz7Pt0I/JSprUjNkWVUaK2I6J1LpNSV3LWTilnh8xuwoftFlKZ649r0XGRlXlt0vRifDOdxP9+mI3/vpjG04vb2fRqPLuodnDF66MXZLmU6V28zLN7WSs0+S6Gd8oMhkJl301ihbxLh4RW5gzN1ZHhpYlP6vBnksvqof+YY8zmSuWnVH4r+VVdeEJAH4YhgND1AYJJCCLMA+DygKDAQ2EQes7jwClWxViRomg9NpcbfysrixrHrbdxfT1NmnWFVptpLpf6g5F3z62jj4MNl8HRyidtoXfObNl8iClTmsUqI6mxN4/d7U9ucix0H87rev5sup1/Iao/F7xBdVZX6OEELK292HV379nHZsKy6h1n1UZaWJsqP8Aqdt8Rqzat34d1x+tdVnfclkXcVKwVXZ/6VkB6EEcYJT7wExQAFAkBsIsRQJy4NPDYCEH6C0D+FMPjDUi0VUyzlMkqr6KDYaFNU/yvdF2fwaCP3P70SZuj6BA37oo7JNhi14tdHzrAYuefqkUi131P4J2qSe6Yvcvdjt1vwhdnOEwCFwMuMAbIH2EQQc8DYUgYhIgy4b5uw3PZsWoWnRdRLRc8K3UsFLnrsOb2+dr8Q72Mq2co2XB1kdZ/kFbRkxItXUmWKU7S/Y5myumvS6vUooVe2NGOsfWOyDpZS2ud3utnXa/fhCtKCTYNioDIpxygMKEACyqAz5NA+EGCk5H7Cn2LHq/hqF+qrMxJfYstUSf4gHuGjg1Lk1bA09IsSfXd7Mev+wdZnII/OP0WTj27977o2onXYmpu9k3IqqiqwjDcp4xDMgqS6iONAORFEJAIeSAK+YgjgUOfRK9AGYZHq1v0S7mgc85KxU9L2TN0bCi7bQU8Lc1S1hb6LmDTTtwSFp6MMNx7GaSLtCvuEG+drN4ld+KWk5zOLyVX1X3ab7EnaOxeyy6I3Yt5m+7medBnnALIzKsj8kIPYB+NwCjCiYtM6SU+PyF3X38A0nn13bYUAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=fcb89937a11913107f44a75433f10538"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Task">2b3a6335531003003bf1d9109ec58759</action_type>
+        <action_type_parent display_value="Create Task">3f9b1ff1531003003bf1d9109ec58775</action_type_parent>
+        <attributes/>
+        <comment>Deployment Prep</comment>
+        <compiled_snapshot>2b3a6335531003003bf1d9109ec58759</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Loaner Laptop">a4b85937a11913107f44a75433f105d5</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:41</sys_created_on>
+        <sys_id>7cb89937a11913107f44a75433f10539</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:41</sys_updated_on>
+        <ui_id>5d49547d-733a-43ab-a075-c6295a717e53</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VVXU/bMBT9K5GfqyylK4W+TaA+MZgGYw8Mopv4hlpzbM9xgKzqf991nLQdMFa2SQOpD/H98rkn56QXCyY4mzKcjGB3NBqPR8MkGdEvK4Z8f5jsYz7em4xzNmAKSqRKB9XX1EEmkWI3IGsfvEtzLh1PpQaFNrVp0j/6cirkojISmvOu/qhNRmchmc+F5BYVm15cDpgBSzc5tGy6uJfaFqqEDCWVnnUwH4PuGhNidEzbghA72uyNjkNCW+7xJAOGdw4VRwJSgKxwwEpQHJy2DZs6W1PAIvATJZtVxVwoRwOZr72rxHe6di/xdQXSZjmG3OqYdlyFcHEIDk5pcu5q25Xmcy1yrAInHAuopTvYjIWCE+OEVqElbB26taxLdRwoYasB/auhSF0RCDR+T4+8W6M4nevbjz3KmVAtJV1S6hzk6gTOWZHVzuNZsAxoXg+g0wNKLGl4WoIxQl2nxuob0Q4kfGV8LekQF1LfEpBKXKsYcr9MTFRDPKP4YRs+Byv84Pc0hpqXA1Y11YGEqlrvR8Sm32qPLmzb7ZUGanxLboVx7+iCG+xWWA46X+w8KbbdbC2uQqDkaWuIasMZpGa67EtNrXyxOCBxOOSRttEnw/1jOozz2vqa5fLKWKGtcE0oH11Vc22dZ6BFSPuHxAeLNNZFbo6RBOO0iQqaSKtJ3Xha44eO+284nmfuLfjuzT3zhEfnPeGPv4be5VgSGQ5D4r7Tu2SYtXb78Gm3d5Ft7L47TpLX5PjwIftjw78Uc298739j86J4SnaTyVpftyDchr2HD53myXu27rcA0Ov+c0DwM55O55nWEkHdFzghejPzC6/FvfPPxP32NSn7b//LXoq0fyXoyx8PIehW0QkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7cb89937a11913107f44a75433f10539"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Ready for Pickup</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Loaner Laptop">a4b85937a11913107f44a75433f105d5</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:41</sys_created_on>
+        <sys_id>f8b89937a11913107f44a75433f1053a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:41</sys_updated_on>
+        <ui_id>a0c31ca7-28c9-4cdd-93b3-5dcfb164bcd3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXWviQBT9K2GeJSTGSuvboggLbgt215duCZOZmzow+eh8WF3xv+9NMolBS9dCX2R9yv2aOed6TvK0J4KTCRkBD8K7cMyiMIqGQTC8HYXJOErCIY8oQEgGJKcZYKcCViiO8YZKWyX2+6kCaoB7hfJ+lbx6jEOfWaUgN4cDtnKhS0l3KzeBGbYWkmOdTJ6eB6SkCg83oMhkf1K6FJ2kCUhsXbbwTuGaXVnFvGA2Q1yxaJMLNzlzFe/7DCs4VMEJgwGBrYGcAwJJqdQwIBnNkWWhdmRilMUE8ucPudx1HWuRm4ZoRrda/MGbR0HVlwIyY24JXRi7BTXpdEYNfcSTmbGq21chGOhmJxxSaqWZ9nNNw0NpRJE3I4Ymsp0upM3y+2YjpDug939YjSCgrHhWyBta6eO6eFu2IOcir1fiKMqCUdlF1BglEmsqOHsCEuodZ7QsRf4Sl6rYiHoYoWT+i8TAT2Xxhndq8ZL7lFW4fdwq9eeYn9XpFVWiIvEDj8Hhw4DonZ5KqvWRCu4wfrUVkoaYoxDXW6hXENdKqIaZEqX5hldtwAE/DJz+k5uPFMbujoLqnXn0wDZmXBoey4LmoGIVB90jvFrQ5twEi7ruLbv65yxxAeDWEj9rIbxPwLniLLfoz3r3TcF54ubLPHF7TZ5wNK7eFP+yQjD88GXbU1Ktft2zgTb48v9tgyDi4fhc8qflzyn+Alyt4ucCJNfvAG3lDhniMhA3wE8k74reyhW7T8GX6T4cB/XvitT/33wRnv8CEP1lKRMJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f8b89937a11913107f44a75433f1053a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Loaner Laptop">a4b85937a11913107f44a75433f105d5</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:41</sys_created_on>
+        <sys_id>b0b89937a11913107f44a75433f1053b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:41</sys_updated_on>
+        <ui_id>32138a7d-fbd5-45b7-be56-37d59fc0ea85</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XXW+jOBSG/0rFdZzFYIjp3ShptZW6UynNzF7MjpDxR2PJgQyYTrNR//sYcAIJaaadSStVmrv4+IP3vD5PDnxZO5I55w6KKMcEQTyCnutCNwx9SmCS+CFN3IQjZ+CkZMHNypzTLGdmfE9UWQXW63HOiebsLMvPPi1Z9TOGQ1rmOU/146NZymSxVGT12e4wETqXipl55/zL14GzJLk5XPPcOV/vTT1XnSIJV2bpdCNvX65eLasxy2i5MLpiuQle250TO3N2NTEzZlMlBw4c/qB5yrjRIYgq+MBZkNQkmeUr51znpQmY9NlNqlbbFXOZ6ibPBXko5P/mwb5XrRPcJEatB9thbP1pwmJCNLk1J1Nd5lu7Mkl50VjCuCCl0uNurFlws9QyS5stmiRqsztT5SL92BjibA/oXEdZGBF8WeVZKW/SErfz7Pt0I/JSprUjNkWVUaK2I6J1LpNSV3LWTilnh8xuwoftFlKZ649r0XGRlXlt0vRifDOdxP9+mI3/vpjG04vb2fRqPLuodnDF66MXZLmU6V28zLN7WSs0+S6Gd8oMhkJl301ihbxLh4RW5gzN1ZHhpYlP6vBnksvqof+YY8zmSuWnVH4r+VVdeEJAH4YhgND1AYJJCCLMA+DygKDAQ2EQes7jwClWxViRomg9NpcbfysrixrHrbdxfT1NmnWFVptpLpf6g5F3z62jj4MNl8HRyidtoXfObNl8iClTmsUqI6mxN4/d7U9ucix0H87rev5sup1/Iao/F7xBdVZX6OEELK292HV379nHZsKy6h1n1UZaWJsqP8Aqdt8Rqzat34d1x+tdVnfclkXcVKwVXZ/6VkB6EEcYJT7wExQAFAkBsIsRQJy4NPDYCEH6C0D+FMPjDUi0VUyzlMkqr6KDYaFNU/yvdF2fQdxHbn/6pM1RdIgbd8UdEmyx68WuDx1gsfNP1SKR674n8E7VJHfM3uVux+434YszHCaBiwEXGAPkjzCIoOeBMCQMQkSZcF+34bnsWDWLzouolguelToWitx1WHP7fG3+oV7G1TOUbLi6SOs/SKvoSYmWriTLFCfpfkcz5fTXpVVq0UIv7GjH2HpHZJ2spbVO7/WzrtdvwhWlBJsGRUDkUw5QmFCABRXA50kg/CDBych9hb5Fj9dw1C9VVuakvsWWqBN8wD1Dx4alSSvgaWmWpPpu9uPX/YMsTsEfnH4Lp57de1907cRrMTU3+yZkVVRVYRjuU8YhGQVJ9ZFGAPIiCEiEPBCFfMSRwKFPolegDMOj1S36pVzQOWel4qel7Bk6NpTdtgKelmYpawt9F7BpJ24JC09GGO69DNJF2hV3iLdOVu+SO3HLSU7nl5Kr6j7tt9gTNHavZRfE7sW8TXfzPOgzTgFk5tUReaEHsI9GYBThxEWm9BKfn5C7rz8AhSvmH7YUAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b0b89937a11913107f44a75433f1053b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Task">2b3a6335531003003bf1d9109ec58759</action_type>
+        <action_type_parent display_value="Create Task">3f9b1ff1531003003bf1d9109ec58775</action_type_parent>
+        <attributes/>
+        <comment>Post Deployment</comment>
+        <compiled_snapshot>2b3a6335531003003bf1d9109ec58759</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Loaner Laptop">a4b85937a11913107f44a75433f105d5</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:41</sys_created_on>
+        <sys_id>78b89937a11913107f44a75433f1053b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:41</sys_updated_on>
+        <ui_id>dbff9405-11da-46ea-b50e-3d77f9c2083a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VVXU/bMBT9K5GfqyylK4W+TaA+MZgGYw8MLCe+odYcO7MdIKv633cdO20HjJVt0kDqQ3y/fO7JOenFgghOpgQmI7Y7Go3Ho2GWjfCXl0O+P8z2oRjvTcYFGRDFKsBKx+xX6lguAWM3TDY+eEcLLh2nUjMFhhqa9Y++HAu5sLVk7XmsP+qSyVlIFnMhuQFFpheXA1Izgzc5MGS6uJfaFqpkOUgsPYswH4Pu2jrE8Ei7ghA72uxNjkNCG+7xZAMCdw4UBwRSMmlhQCqmOHPatGTqTIMBA4yfKNmuKuZCORxIfO2dFd/x2r3M15WAmxUQcqsjjVyFcHnIHDvFyYVrTCwt5loUYAMnHErWSHewGQsFJ7UTWoWWsHXo1rKp1HGghKwG9K8GI41FEFD7PT3yuEZ5Ote3H3uUM6E6SmJS6oLJ1Yk5Z0TeOI9nQXKG83oAUQ8gocLhtGJ1LdQ1rY2+Ed1AxFel1xIPaSn1LQKx4lqlrPDLpEg1S2cYP+zC58wIP/g9jsHm5YDY1h5IZu16PySWfms8urBt3IsGanxLYUTt3uEFNxBXWA6iL3aeFNtuvhZXKUBy2hnCbjgD1YyXfWmwlS8WBygOBzzRJvlUc/9Ih2nRGF+zXF7VRmgjXBvKR1d2ro3zDHQIcf+Q+ACm1KZK3BySWluX4FJSt57QxPNr04eO+284nmfuLfjuzT3zhCfnPeGPv4be5VAhGQ5C4r7TYzLMWrt9+LTbY2Qbu++Os+w1OT58yP7Y8C/F3Bvf+9/YvCyfkt1kstbXLRNuw97Dh07z5D1b91sA6HX/OSD4GU/Uea61BKbuCxwRvZn5hdfi3vln4n77mpT9t/9lL0XavxL05Q+d8raT0QkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=78b89937a11913107f44a75433f1053b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Closed Complete</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Loaner Laptop">a4b85937a11913107f44a75433f105d5</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:41</sys_created_on>
+        <sys_id>30b89937a11913107f44a75433f1053c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:41</sys_updated_on>
+        <ui_id>7a1b5737-ee25-4e9d-ae6d-4286f5c0e1f0</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K5GfUZQQilreJhDSJNZKdOOlqyLHvimWHCe1HQpD/PfdJE6IoOqo1Bc0nnK/7HMu5yRPeyI4mZAR8CC8C8csCqNoGATD21GYjKMkHPKIAoRkQBTNADs1sFxzjDdUllViv59qoBa4l2vvV8Grxzj0Wak1KHs4YCsXppB0t3ITmGFrITnWyeTpeUAKqvFwC5pM9ielS9FJmoDE1mUL7xSu3RVVzHNWZogrFm1y4SZnruJ9n2EFhyo4YTAgsLWgOCCQlEoDA5JRhSxzvSMTq0tMIH/+oOSu61gLZRuiGd0a8QdvHgVVXwrIjLkldGHsFtSk0xm19BFPZrbU3b5ywcA0O+GQ0lLaaT/XNDwUVuSqGbE0ke10LstM3TcbId0Bvf+jNAgCiopnhbyhlT6u87dlC3IuVL0SR1HmjMouotZqkZS2grMnIKHecUaLQqiXuND5RtTDCCXzXyQGfirzN7zTiBflU1bh9nGr1J9jflanV1SLisQPPAaHDwNidmYqqTFHKrjD+LWskDTEHIW43kK9grhWQjXMtCjsN7xqAw74YeD0n9x8pDB2dxRU78yjB7Yx49LyWOZUgY51HHSP8FqCsecmWNR1b9nVP2eJCwC3lvhZC+F9As4VZ7lFf9a7bwrOEzdf5onba/KEo3H1pviXFYLhhy/bnpJq9ZueDYzFl//vMggiHp0r/qT6Ob1fgKrV+1yA5OYdmK3YIUNYFuIG9ongXdFbuWL3Ifgy1YfjoP5dkfb/m+/B81/jIPf8EQkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=30b89937a11913107f44a75433f1053c"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=a4b85937a11913107f44a75433f105d5"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=a4b85937a11913107f44a75433f105d5"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=a4b85937a11913107f44a75433f105d5"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=a4b85937a11913107f44a75433f105d5"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_a4b85937a11913107f44a75433f105d5</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:41</sys_created_on>
+        <sys_id>74b89937a11913107f44a75433f1052e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">481b6e8fed5513107f443f1dfe136920</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:41</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_a4b85937a11913107f44a75433f105d5</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:40</sys_created_on>
+        <sys_id>78b89937a11913107f44a75433f10523</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">481b6e8fed5513107f443f1dfe136920</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:40</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_a4b85937a11913107f44a75433f105d5</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:40</sys_created_on>
+        <sys_id>f8b85937a11913107f44a75433f105ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">481b6e8fed5513107f443f1dfe136920</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:40</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_a4b85937a11913107f44a75433f105d5"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_a4b85937a11913107f44a75433f105d5"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>bf9085bfa15513107f44a75433f1050b</sys_id>
+        <latest_snapshot>a4b85937a11913107f44a75433f105d5</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=bf9085bfa15513107f44a75433f1050b^sys_idNOT IN4db89937a11913107f44a75433f10560"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan/>
+        <plan_id>bf9085bfa15513107f44a75433f1050b</plan_id>
+        <snapshot>a4b85937a11913107f44a75433f105d5</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4db89937a11913107f44a75433f10560</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:41</sys_updated_on>
+        <trigger display_value="">8db89937a11913107f44a75433f1055c</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=bf9085bfa15513107f44a75433f1050b"/>
+</record_update>
