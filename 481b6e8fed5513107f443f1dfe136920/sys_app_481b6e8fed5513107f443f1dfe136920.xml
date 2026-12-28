@@ -25,7 +25,7 @@
         <scoped_administration>false</scoped_administration>
         <short_description>App that enables users to checkout loaner equipment</short_description>
         <source>x_cdltd_loaner_r_0</source>
-        <store_correlation_id>REPOAPP0000003001</store_correlation_id>
+        <store_correlation_id>REPOAPP0000003002</store_correlation_id>
         <store_url/>
         <subscription_entitlement/>
         <sys_class_name>sys_app</sys_class_name>
@@ -33,16 +33,16 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-26 08:51:05</sys_created_on>
         <sys_id>481b6e8fed5513107f443f1dfe136920</sys_id>
-        <sys_mod_count>13</sys_mod_count>
+        <sys_mod_count>15</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-28 05:17:08</sys_updated_on>
+        <sys_updated_on>2026-12-28 13:14:55</sys_updated_on>
         <template/>
         <trackable>true</trackable>
         <uninstall_blocked>false</uninstall_blocked>
         <user_role/>
         <vendor/>
         <vendor_prefix/>
-        <version>1.0.6</version>
+        <version>1.0.7</version>
     </sys_app>
     <sys_translated_text action="delete_multiple" query="documentkey=481b6e8fed5513107f443f1dfe136920"/>
 </record_update>

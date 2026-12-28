@@ -15,6 +15,7 @@
         <element label="Location to be used" max_length="40" name="location_to_be_used" type="string"/>
         <element label="Other" max_length="40" name="other" type="string"/>
         <element default="Hi" hint="Provide mandataroty value" label="LNR_Test_String" max_length="40" name="lnr_test_string" type="string"/>
+        <element label="Pick up reminder" max_length="255" name="pick_up_reminder" type="glide_date_time"/>
         <element choice="3" default="cmdb_ci_computer" label="Item type" max_length="255" name="item_type" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Projector" sequence="2" value="cmdb_ci_projector"/>
