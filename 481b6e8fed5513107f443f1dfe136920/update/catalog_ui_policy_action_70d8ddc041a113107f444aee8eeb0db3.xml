@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="INSERT_OR_UPDATE">
+        <catalog_item display_value="Loaner Request">f01849c4412113107f444aee8eeb0d6d</catalog_item>
+        <catalog_variable>IO:e218c9c4412113107f444aee8eeb0dd7</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 05:25:42</sys_created_on>
+        <sys_id>70d8ddc041a113107f444aee8eeb0db3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>other</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">481b6e8fed5513107f443f1dfe136920</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">481b6e8fed5513107f443f1dfe136920</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_70d8ddc041a113107f444aee8eeb0db3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 05:25:42</sys_updated_on>
+        <table/>
+        <ui_policy display_value="Only show 'Other' field if 'Depot' value is 'Other'">84389d8041a113107f444aee8eeb0ddd</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>other</variable>
+        <variable_set/>
+        <visible>true</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=70d8ddc041a113107f444aee8eeb0db3"/>
+</record_update>
